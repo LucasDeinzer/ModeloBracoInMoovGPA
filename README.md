@@ -26,10 +26,6 @@ Todos os modelos estão em formato 3MF.
 
 Os modelos foram validados dimensionalmente em CAD e por protótipos preliminares. A montagem física completa e os ensaios com carga ainda não foram realizados.
 
-## Licença
-
-A definir.
-
 ## Créditos
 
 Baseado no projeto InMoov, de Gaël Langevin.
